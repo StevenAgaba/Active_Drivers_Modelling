@@ -5,9 +5,6 @@
 ### Sanyu Sharon |RegNo: S26M19/022  
 
 ### Contribution Table
-
-Github link:https://github.com/StevenAgaba/Active_Drivers_Modelling/tree/main
-
 | Team Member | Specific Roles and Tasks Completed |
 |---|---|
 | **Member 1: Sanyu Sharon/ RegNo: S26M19/022** | - Prepared, cleaned, and organised the hourly and zone-level dataset for analysis.<br>- Defined the research question, objectives, variables, and hypotheses.<br>- Conducted exploratory data analysis (EDA), including descriptive statistics and visualisations.<br>- Developed and assessed initial count regression models, including Poisson and Negative Binomial models.<br>- Interpreted initial model estimates and diagnostic findings. |
