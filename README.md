@@ -1,5 +1,19 @@
 # Active Drivers Supply Modelling
 
+### Agaba Steven- |RegNo: S26M19/002 
+
+### Sanyu Sharon |RegNo: S26M19/022  
+
+### Contribution Table
+
+Github link:https://github.com/StevenAgaba/Active_Drivers_Modelling/tree/main
+
+| Team Member | Specific Roles and Tasks Completed |
+|---|---|
+| **Member 1: Sanyu Sharon/ RegNo: S26M19/022** | - Prepared, cleaned, and organised the hourly and zone-level dataset for analysis.<br>- Defined the research question, objectives, variables, and hypotheses.<br>- Conducted exploratory data analysis (EDA), including descriptive statistics and visualisations.<br>- Developed and assessed initial count regression models, including Poisson and Negative Binomial models.<br>- Interpreted initial model estimates and diagnostic findings. |
+| **Member 2: Agaba Steven/ RegNo: S26M19/002** | - Explored alternative rainfall specifications and predictor functional forms.<br>- Developed and assessed interaction models, including rainfall × charger-distance effects.<br>- Conducted additional model checks using clustered robust standard errors and Generalised Estimating Equations (GEE).<br>- Performed sensitivity and ablation analyses to assess model robustness.<br>- Conducted rolling-origin cross-validation and interpreted predictive performance. |
+| **Both Members** | - Reviewed and discussed the modelling results and their implications.<br>- Contributed to the interpretation of findings and critical reflection on study limitations.<br>- Developed operational recommendations based on the findings.<br>- Reviewed and finalised the Jupyter Notebook and presentation. |
+
 ## 1. Project Overview
 
 This project investigates the relationship between weather conditions, demand characteristics, charging-station accessibility, and the number of active drivers across different operational zones.
